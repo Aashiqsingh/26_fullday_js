@@ -9,6 +9,7 @@ function submitHandler(event){
     let ans = document.getElementById("ans");
 
     ans.innerHTML = name.value;
+    ans.innerHTML = "<br>";
     
     
     
