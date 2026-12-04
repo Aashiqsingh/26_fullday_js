@@ -4,6 +4,8 @@ let name = "pooja khan";
 // console.log(str.length);
 
 
+
+
 // let ans = str.charAt(4);
 // console.log(ans);
 
@@ -18,6 +20,7 @@ let name = "pooja khan";
 
 // let ans = str + name;
 // console.log(ans);
+
 
 
 // take username form user and print  poojakhan => @poojakhan9
