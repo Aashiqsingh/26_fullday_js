@@ -6,13 +6,18 @@ function submitHandler(event){
     
     let nameRegex = /[A-Z]{1}[A-Za-z0-9]+$/;
 
+
     if(!name.match(nameRegex))
     {
+        
         nameErr.innerHTML = "First letter must be capital.";
+        
+        
     }
     else{
         nameErr.innerHTML = name;
     }
+
     
 
 }
