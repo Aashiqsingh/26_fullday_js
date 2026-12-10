@@ -8,25 +8,33 @@ const setDetails = ()=>{
     console.log(email.value)
     
     
+    
 
 
-    localStorage.setItem("name",name.value);
-    localStorage.setItem("email",email.value);
-    localStorage.setItem("age",age.value)
+
+    // localStorage.setItem("name",name.value);
+    // localStorage.setItem("email",email.value);
+    // localStorage.setItem("age",age.value)
 
   
+ let users = JSON.parse(localStorage.getItem("users")) || [];
 
-
+ console.log(users);
+ 
     // console.log(name.value + email.value + age.value);
-    // let user = {
-    //     name:name.value,
-    //     age:age.value,
-    //     email:email.value
-    // }
+    let user = {
+        name:name.value,
+        age:age.value,
+        email:email.value
+    }
+    users.push(user);
+    localStorage.setItem("users",JSON.stringify(users))
 
     // console.log(user);
 
     
+
+    // location.href = "../localstorage2.html"
     
 }
 
