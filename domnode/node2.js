@@ -5,6 +5,7 @@ const users = [
     age: 22,
     gender: "female",
     address: "surat",
+    url:"../image/images.jpg"
   },
   {
     id: 2,
@@ -12,6 +13,7 @@ const users = [
     age: 21,
     gender: "female",
     address: "banglore",
+    url:"../image/img2.jpg"
   },
   {
     id: 3,
@@ -19,6 +21,7 @@ const users = [
     age: 23,
     gender: "female",
     address: "ahmedabad",
+    url:"../image/img3.jpg"
   },
   {
     id: 4,
@@ -26,6 +29,7 @@ const users = [
     age: 27,
     gender: "male",
     address: "mumbai",
+    url:"../image/img4.jpg"
   },
   {
     id: 5,
@@ -33,6 +37,7 @@ const users = [
     age: 21,
     gender: "female",
     address: "yogi chowk",
+    url:"../image/images.jpg"
   },
 ];
 
@@ -48,12 +53,24 @@ const addData = () => {
     let ageTd = document.createElement("td");
     let genderTd = document.createElement("td");
     let addressTd = document.createElement("td");
+    let imageTd = document.createElement("td");
+    let img = document.createElement("img");
+    let actionTd = document.createElement("td");
+    let deleteBtn = document.createElement("button");
+    deleteBtn.innerHTML = "delete";
+    deleteBtn.className = "btn btn-danger";
+    deleteBtn.addEventListener("click",()=>{
+      tr.remove();
+    })
 
     idTd.innerHTML = users[i].id;
     nameTd.innerHTML = users[i].name;
     ageTd.innerHTML = users[i].age;
     genderTd.innerHTML = users[i].gender;
     addressTd.innerHTML = users[i].address;
+    img.src = users[i].url;
+    img.style.width = "100px";
+    img.style.height = "100px";
 
     tbody.appendChild(tr);
     tr.appendChild(idTd);
@@ -61,5 +78,9 @@ const addData = () => {
     tr.appendChild(ageTd);
     tr.appendChild(genderTd);
     tr.appendChild(addressTd);
+    tr.appendChild(imageTd);
+    imageTd.appendChild(img);
+    tr.appendChild(actionTd);
+    actionTd.appendChild(deleteBtn);
   }
 };

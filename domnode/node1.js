@@ -30,6 +30,13 @@ let ans = document.getElementById("ans");
     link.href = "https://www.google.com";
 
 
+    let img = document.createElement("img");
+    img.src = "../image/img2.jpg";
+    img.style.height = "200px";
+    img.style.width = "200px";
+
     ans.appendChild(link);
+    ans.appendChild(document.createElement("br"));
+    ans.appendChild(img);
 
 }
